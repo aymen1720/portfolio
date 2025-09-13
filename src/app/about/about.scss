@@ -1,0 +1,18 @@
+.about {
+  background: #14213d;
+  color: #eaf6ff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  max-width: 900px;
+  margin: 2rem auto;
+  h2 {
+    color: #00aaff;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+  }
+}
